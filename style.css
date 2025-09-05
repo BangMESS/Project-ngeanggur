@@ -1,0 +1,702 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f2f2f2;
+  color: #333;
+  line-height: 1.5;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Header / Navbar */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: #fff;
+  padding: 10px 20px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #ddd;
+  gap: 20px;
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.search-bar {
+  flex: 1;
+  max-width: 500px;
+  margin-right: 40px;
+}
+
+.search-bar input {
+  width: 100%;
+  padding: 8px 15px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  font-size: 14px;
+  outline: none;
+}
+
+.search-bar input:focus {
+  border-color: #007bff;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-icons span {
+  font-size: 20px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-icons span:hover {
+  color: #007bff;
+}
+
+.nav-icons .click {
+  margin-left: 30px;
+}
+
+/* Layout utama */
+.container {
+  display: flex;
+  padding: 20px;
+  gap: 20px;
+}
+
+.sidebar-left,
+.sidebar-right {
+  width: 20%;
+}
+
+.content {
+  width: 60%;
+}
+
+/* Sidebar kiri */
+.profile-card {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.profile-bg {
+  background: red;
+  height: 60px;
+}
+
+.profile-info {
+  text-align: center;
+  padding: 15px;
+}
+
+.profile-info .avatar {
+  width: 70px;
+  height: 70px;
+  background: gray;
+  border-radius: 50%;
+  margin: -35px auto 10px;
+  border: 3px solid white;
+}
+
+.profile-info h3 {
+  font-size: 16px;
+  margin-bottom: 5px;
+}
+
+.profile-info p {
+  font-size: 13px;
+  color: #555;
+}
+
+.relasi {
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.menu {
+  background: white;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.menu ul {
+  list-style: none;
+}
+
+.menu ul li {
+  padding: 12px 15px;
+  border-bottom: 1px solid #eee;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.menu ul li:hover {
+  background: #f9f9f9;
+}
+
+/* Konten tengah */
+.question-box {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.question-box img {
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.buttons {
+  margin-top: 15px;
+}
+
+.buttons button {
+  padding: 10px 20px;
+  margin: 5px;
+  border-radius: 20px;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.buttons .yes {
+  background: #007bff;
+  color: white;
+}
+
+.buttons .no {
+  background: #ddd;
+}
+
+/* Post box */
+.post-box {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.post-input {
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  padding: 8px 12px;
+  margin-bottom: 10px;
+}
+
+.post-input input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+}
+
+.post-icons {
+  display: flex;
+  gap: 20px;
+  font-size: 18px;
+  justify-content: flex-start;
+  padding-left: 5px;
+}
+
+/* Rekomendasi PT */
+.recommend-box {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.company {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.company .logo {
+  width: 45px;
+  height: 45px;
+  background: #fff;
+  border-radius: 6px;
+  margin-right: 10px;
+}
+
+.company .desc {
+  flex: 1;
+}
+
+.company h4 {
+  font-size: 15px;
+}
+
+.company p {
+  font-size: 12px;
+  color: #555;
+}
+
+.company button {
+  padding: 6px 15px;
+  border: 1px solid #007bff;
+  border-radius: 20px;
+  background: white;
+  cursor: pointer;
+  font-size: 13px;
+  color: #007bff;
+  transition: 0.2s;
+}
+
+.company button:hover {
+  background: #007bff;
+  color: white;
+}
+
+.company button.following {
+  background: #007bff;
+  color: white;
+}
+
+/* Feed */
+.feed .post {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  border: 1px solid #ddd;
+}
+
+.feed .post h4 {
+  font-size: 15px;
+  margin-bottom: 5px;
+}
+
+.feed .post span {
+  font-size: 12px;
+  color: #777;
+}
+
+.feed .post p {
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.feed .post .image {
+  height: 160px;
+  background: #ccc;
+  margin-top: 10px;
+  border-radius: 6px;
+}
+
+.post .image img {
+  width: 100%;
+  max-height: 500px; 
+  border-radius: 6px;
+  object-fit: contain;
+}
+
+/* Aksi posting */
+.post-actions {
+  display: flex;
+  gap: 15px;
+  margin-top: 10px;
+}
+
+.post-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  color: #555;
+  transition: 0.2s;
+}
+
+.post-actions button:hover {
+  color: #007bff;
+  transform: scale(1.1);
+}
+
+.like-btn.liked {
+  color: #e63946;
+  font-weight: bold;
+}
+
+/* Komentar */
+.comment-section {
+  margin-top: 10px;
+}
+
+.comment-section input {
+  width: 100%;
+  padding: 8px;
+  font-size: 13px;
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  outline: none;
+  margin-bottom: 5px;
+}
+
+.comment-list {
+  margin-top: 5px;
+}
+
+.comment {
+  font-size: 13px;
+  margin-bottom: 5px;
+  padding-left: 10px;
+  border-left: 2px solid #ddd;
+}
+
+/* Box acara */
+.event-box {
+  margin-top: 20px;
+  background: white;
+  border-radius: 8px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.event-box h3 {
+  margin-bottom: 12px;
+  color: #007bff;
+  font-size: 16px;
+  font-weight: bold;
+}
+
+.event {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #fafafa;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.event:hover {
+  transform: translateX(3px);
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.event-info h4 {
+  margin-bottom: 4px;
+  font-size: 15px;
+  color: #333;
+}
+
+.event-info p {
+  font-size: 13px;
+  color: #555;
+  margin-bottom: 3px;
+}
+
+.event-info span {
+  font-size: 12px;
+  color: gray;
+}
+
+.join-btn {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.3s;
+}
+
+.join-btn:hover {
+  background: #0056b3;
+}
+
+.join-btn.joined {
+  background: #34a853;
+  animation: pulse 0.6s ease;
+}
+
+/* Footer */
+.footer {
+  margin-top: 30px;
+  padding: 15px 20px;
+  background: #fff;
+  border-top: 1px solid #ddd;
+  text-align: center;
+  font-size: 14px;
+  color: #555;
+}
+
+.footer p {
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.footer-links a {
+  margin: 0 8px;
+  text-decoration: none;
+  color: #007bff;
+  transition: color 0.3s;
+}
+
+.footer-links a:hover {
+  color: #0056b3;
+  text-decoration: underline;
+}
+
+/* Tombol lihat postingan */
+.see-more {
+  text-align: center;
+  margin: 30px 0 20px;
+}
+
+#seeMoreBtn {
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  border: none;
+  padding: 12px 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+#seeMoreBtn:hover {
+  background: linear-gradient(135deg, #2575fc, #6a11cb);
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.3);
+}
+
+#seeMoreBtn:active {
+  transform: scale(0.95);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+}
+
+/* Berita */
+.sidebar-right .news {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.news h4 {
+  margin-bottom: 12px;
+  font-size: 16px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.news ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.news ul li {
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  border-radius: 6px;
+  background: #fafafa;
+  border: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.news ul li:hover {
+  background: #f0f7ff;
+  border-color: #cce5ff;
+  transform: translateX(3px);
+}
+
+.news ul li::before {
+  content: "📰";
+  margin-right: 8px;
+}
+
+.news ul li span {
+  font-size: 12px;
+  color: gray;
+}
+
+/* Box saham */
+.sidebar-right .stock {
+  background: white;
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  border: 1px solid #ddd;
+}
+
+.stock h4 {
+  margin-bottom: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+.stock ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.stock ul li {
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #eee;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.stock ul li:hover {
+  transform: translateX(3px);
+  background: #f9f9f9;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.stock ul li.naik {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.stock ul li.naik::before {
+  content: "📈 ";
+}
+
+.stock ul li.turun {
+  color: #dc3545;
+  font-weight: 600;
+}
+
+.stock ul li.turun::before {
+  content: "📉 ";
+}
+
+/* Misc */
+.gambarawal {
+  width: 400px;
+  height: auto;
+  margin-bottom: 10px;
+}
+
+.logongeanggur {
+  width: 60px;
+  height: auto;
+}
+
+.desc .followpt {
+  color: blue;
+}
+
+.linkk {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Post container */
+.post {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 15px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+/* Header post */
+.post h4 {
+  font-size: 15px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.post h4 span {
+  font-weight: normal;
+  color: gray;
+  font-size: 13px;
+}
+
+/* Teks post */
+.post p {
+  margin-bottom: 12px;
+  font-size: 14px;
+  color: #444;
+}
+
+/* Container gambar */
+.post .image {
+  width: 100%;
+  height: 280px; /* tinggi sama untuk semua post */
+  overflow: hidden;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+/* Gambar dalam post */
+.post .post-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* gambar menyesuaikan div */
+  display: block;
+}
+
+/* Tombol aksi */
+.post-actions {
+  display: flex;
+  justify-content: space-around;
+  border-top: 1px solid #eee;
+  padding-top: 8px;
+}
+
+.post-actions button {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  transition: background 0.2s ease;
+}
+
+.post-actions button:hover {
+  background: #f0f0f0;
+}

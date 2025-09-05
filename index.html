@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Page</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <div class="container">
+    <!-- Bagian Kiri -->
+    <div class="left">
+      <img src="https://cdn-icons-png.flaticon.com/512/4140/4140061.png" alt="avatar">
+      <p id="info-text">Belum punya akun nih?, kuy daftar</p>
+      <button id="toggleBtn">Gass Daftar!</button>
+    </div>
+
+    <!-- Bagian Kanan -->
+    <div class="right">
+      <h2 id="form-title">LOGIN</h2>
+    <form id="form" action="halaman.html" method="GET">
+    <div class="input-box" id="nama-field" style="display:none;">
+        <input type="text" placeholder="NAMA" name="nama">
+    </div>
+    <div class="input-box">
+        <input type="text" placeholder="NO / EMAIL" name="email">
+    </div>
+    <div class="input-box">
+        <input type="password" placeholder="PASSWORD" name="password">
+    </div>
+    <button type="submit" class="btn-login" id="submit-btn">LOGIN</button>
+    <p class="forgot" id="forgot-text">Aduhh, lupa password nih....</p>
+    </form>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

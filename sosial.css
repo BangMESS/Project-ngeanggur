@@ -1,0 +1,92 @@
+/* Reset */
+* {margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body {background:#f0f3f9;color:#333;height:100vh;display:flex;flex-direction:column}
+
+/* Header */
+.header {
+  position:sticky;top:0;z-index:100;background:#fff;
+  padding:10px 20px;display:flex;align-items:center;
+  border-bottom:1px solid #ddd;gap:20px;
+}
+.logongeanggur{width:60px;height:auto}
+.search-bar{flex:1;max-width:500px;margin-right:40px}
+.search-bar input{width:100%;padding:8px 15px;border:1px solid #ccc;border-radius:20px;font-size:14px;outline:none}
+.nav-icons{display:flex;align-items:center;gap:25px}
+.nav-icons span{font-size:20px;font-weight:500;cursor:pointer;transition:.3s}
+.linkk{text-decoration:none;color:inherit}
+.nav-icons span:hover{color:#2575fc;transform:scale(1.05)}
+
+/* Layout */
+.content {flex:1;display:grid;grid-template-columns:2fr 1fr;gap:20px;padding:20px}
+.pesan {
+  display:flex;flex-direction:column;background:#fff;border-radius:12px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);padding:20px;
+}
+.chat-window{flex:1;overflow-y:auto;padding:10px;margin-bottom:10px;background:#f9fafc;border-radius:8px}
+.chat-message{margin:5px 0;padding:10px 15px;border-radius:20px;max-width:70%;animation:fadeIn .3s ease-in}
+.chat-message.bot{background:#e0e6ed;align-self:flex-start}
+.chat-message.user{background:#2575fc;color:#fff;align-self:flex-end}
+.chat-input{display:flex;gap:10px}
+.chat-input input{
+  flex:1;padding:10px 15px;border:1px solid #ccc;border-radius:20px;
+  outline:none;transition:.3s;
+}
+.chat-input input:focus{border-color:#2575fc;box-shadow:0 0 5px rgba(37,117,252,.4)}
+.chat-input button{
+  padding:10px 20px;border:none;border-radius:20px;
+  background:linear-gradient(135deg,#2575fc,#1b5fc9);
+  color:#fff;cursor:pointer;transition:.3s;box-shadow:0 4px 10px rgba(0,0,0,.2);
+}
+.chat-input button:hover{transform:scale(1.05);background:linear-gradient(135deg,#1b5fc9,#2575fc)}
+
+/* Sidebar */
+.side{display:flex;flex-direction:column;gap:20px}
+.section-box{
+  background:#fff;padding:20px;border-radius:12px;
+  box-shadow:0 3px 10px rgba(0,0,0,0.1);transition:.3s;
+}
+.section-box:hover{transform:translateY(-3px);box-shadow:0 6px 15px rgba(0,0,0,.15)}
+
+/* Teman */
+.friend-box ul{list-style:none;display:flex;flex-direction:column;gap:15px}
+.friend-box li{
+  display:flex;align-items:center;justify-content:space-between;
+  gap:10px;padding:12px 15px;border-radius:10px;transition:.3s;cursor:pointer;
+  background:#f8faff;
+}
+.friend-box li:hover{background:#eaf1fb;transform:scale(1.02)}
+.friend-box .profile{border-radius:50%;width:50px;height:50px}
+.friend-info{display:flex;align-items:center;gap:12px;font-size:16px;font-weight:500;color:#444}
+.friend-btn{
+  background:linear-gradient(135deg,#4a90e2,#357ABD);
+  color:#fff;border:none;padding:8px 14px;border-radius:10px;
+  cursor:pointer;box-shadow:0 4px 8px rgba(0,0,0,.2);transition:.3s;
+}
+.friend-btn:hover{transform:scale(1.08);background:linear-gradient(135deg,#357ABD,#4a90e2)}
+
+/* Notifikasi */
+.notif-box ul{list-style:none;display:flex;flex-direction:column;gap:12px}
+.notif-box li{
+  display:flex;align-items:center;justify-content:space-between;
+  padding:10px;border-bottom:1px solid #eee;transition:.3s;
+  border-radius:8px;
+}
+.notif-box li:hover{background:#f0f4fb;transform:scale(1.02)}
+.notif-avatar{
+  background:#2575fc;color:#fff;width:40px;height:40px;
+  display:flex;align-items:center;justify-content:center;
+  border-radius:50%;font-weight:bold;box-shadow:0 3px 6px rgba(0,0,0,.2)
+}
+.notif-content{flex:1;margin-left:10px}
+.notif-preview{display:block;font-size:13px;color:#666}
+.notif-badge{
+  background:#ff4d4d;color:#fff;border-radius:12px;padding:5px 10px;
+  font-size:13px;box-shadow:0 2px 6px rgba(0,0,0,.2);transition:.3s;
+}
+.notif-badge:hover{transform:scale(1.1)}
+
+/* Footer */
+.footer{padding:15px 20px;background:#fff;border-top:1px solid #ddd;text-align:center;font-size:14px;color:#555}
+
+/* Animasi */
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}
